@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-labelledby="title desc">
+<title id="title">Bamboo: growth begins beneath the surface</title><desc id="desc">Five stages show small bamboo shoots developing roots, followed by tall leafy bamboo stalks.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e8eee5"/><stop offset="1" stop-color="#faf8ef"/></linearGradient><linearGradient id="stalk"><stop stop-color="#315b3c"/><stop offset=".45" stop-color="#8fae62"/><stop offset="1" stop-color="#486d3d"/></linearGradient>
+<g id="leaf"><path d="M0 0 Q8 -23 34 -23 Q23 -3 0 0" fill="#486d5c"/><path d="M0 0L25 -18" fill="none" stroke="#9caf7b" stroke-width="1"/></g></defs>
+<rect width="600" height="360" rx="12" fill="url(#sky)"/><path d="M0 236 Q140 224 300 236T600 234V360H0Z" fill="#e5d6bd"/><path d="M0 236 Q140 224 300 236T600 234" fill="none" stroke="#b1b98b" stroke-width="3"/>
+<g font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#203f3b">
+<text x="60" y="26" font-weight="bold">Yr 1</text>
+<path d="M60 234 Q55 250 45 258 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M60 234 Q55 261 39 269 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M60 234 Q65 250 75 258 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M60 234 Q65 261 81 269 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="55" y="210" width="10" height="24" rx="4" fill="url(#stalk)"/>
+<path d="M54 224h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M60 230.0q10 -14 20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(72 221.0) scale(0.8 .8)"/>
+<path d="M60 234.0q-10 -14 -20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(48 225.0) scale(-0.8 .8)"/>
+<text x="60" y="344" font-size="12">Roots</text>
+<text x="180" y="26" font-weight="bold">Yr 2</text>
+<path d="M180 234 Q175 250 165 258 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M180 234 Q175 261 159 269 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M180 234 Q175 272 153 280 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M180 234 Q185 250 195 258 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M180 234 Q185 261 201 269 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M180 234 Q185 272 207 280 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="175" y="199" width="10" height="35" rx="4" fill="url(#stalk)"/>
+<path d="M174 224h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M180 219.0q10 -14 20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(192 210.0) scale(0.8 .8)"/>
+<path d="M180 228.5q-10 -14 -20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(168 219.5) scale(-0.8 .8)"/>
+<text x="180" y="344" font-size="12">Deeper</text>
+<text x="300" y="26" font-weight="bold">Yr 3–4</text>
+<path d="M300 234 Q295 250 285 258 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M300 234 Q295 261 279 269 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M300 234 Q295 272 273 280 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M300 234 Q295 283 267 291 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M300 234 Q305 250 315 258 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M300 234 Q305 261 321 269 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M300 234 Q305 272 327 280 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M300 234 Q305 283 333 291 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="295" y="188" width="10" height="46" rx="4" fill="url(#stalk)"/>
+<path d="M294 224h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M294 202h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M300 208.0q10 -14 20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(312 199.0) scale(0.8 .8)"/>
+<path d="M300 223.0q-10 -14 -20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(288 214.0) scale(-0.8 .8)"/>
+<text x="300" y="344" font-size="12">Stronger</text>
+<text x="420" y="26" font-weight="bold">Yr 5</text>
+<path d="M420 234 Q415 250 405 258 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M420 234 Q415 261 399 269 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M420 234 Q415 272 393 280 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M420 234 Q415 283 387 291 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M420 234 Q415 294 381 302 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M420 234 Q425 250 435 258 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M420 234 Q425 261 441 269 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M420 234 Q425 272 447 280 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M420 234 Q425 283 453 291 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M420 234 Q425 294 459 302 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="415" y="170" width="10" height="64" rx="4" fill="url(#stalk)"/>
+<path d="M414 224h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M414 202h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M414 180h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M420 190.0q10 -14 20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(432 181.0) scale(0.8 .8)"/>
+<path d="M420 214.0q-10 -14 -20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(408 205.0) scale(-0.8 .8)"/>
+<text x="420" y="344" font-size="12">Anchored</text>
+<text x="540" y="26" font-weight="bold">~6 weeks</text>
+<path d="M540 234 Q535 250 525 258 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M540 234 Q535 261 519 269 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M540 234 Q535 272 513 280 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M540 234 Q535 283 507 291 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M540 234 Q535 294 501 302 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M540 234 Q535 305 495 313 m8 -5 l-10 -6 m2 11 l-5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M540 234 Q545 250 555 258 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M540 234 Q545 261 561 269 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M540 234 Q545 272 567 280 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M540 234 Q545 283 573 291 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M540 234 Q545 294 579 302 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M540 234 Q545 305 585 313 m-8 -5 l10 -6 m-2 11 l5 9" fill="none" stroke="#96784e" stroke-width="1.6" stroke-linecap="round"/>
+<rect x="535" y="64" width="10" height="170" rx="4" fill="url(#stalk)"/>
+<path d="M534 224h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M534 202h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M534 180h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M534 158h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M534 136h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M534 114h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M534 92h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M534 70h12" stroke="#c6d6a1" stroke-width="3"/>
+<path d="M540 84.0q10 -14 20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(552 75.0) scale(0.8 .8)"/>
+<path d="M540 109.66666666666667q-10 -14 -20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(528 100.66666666666667) scale(-0.8 .8)"/>
+<path d="M540 135.33333333333334q10 -14 20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(552 126.33333333333334) scale(0.8 .8)"/>
+<path d="M540 161.0q-10 -14 -20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(528 152.0) scale(-0.8 .8)"/>
+<path d="M540 186.66666666666669q10 -14 20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(552 177.66666666666669) scale(0.8 .8)"/>
+<path d="M540 212.33333333333334q-10 -14 -20 -14" fill="none" stroke="#486d5c" stroke-width="2"/><use href="#leaf" transform="translate(528 203.33333333333334) scale(-0.8 .8)"/>
+<path d="M526 233Q515 150 517 100" stroke="#6e8e52" stroke-width="6" fill="none"/>
+<path d="M513 120h8" stroke="#c6d6a1" stroke-width="2"/><use href="#leaf" transform="translate(516 120) scale(-.7 .7)"/>
+<path d="M513 149h8" stroke="#c6d6a1" stroke-width="2"/><use href="#leaf" transform="translate(516 149) scale(-.7 .7)"/>
+<path d="M513 178h8" stroke="#c6d6a1" stroke-width="2"/><use href="#leaf" transform="translate(516 178) scale(-.7 .7)"/>
+<path d="M513 207h8" stroke="#c6d6a1" stroke-width="2"/><use href="#leaf" transform="translate(516 207) scale(-.7 .7)"/>
+<text x="540" y="344" font-size="12">Thriving</text>
+</g></svg>
